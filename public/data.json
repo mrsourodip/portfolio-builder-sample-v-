@@ -1,0 +1,170 @@
+{
+  "name": "SOURODIP KUNDU",
+  "title": "Lead Software Engineer",
+  "summary": "React-focused Lead Software Engineer with 4+ years of experience building and modernizing enterprise-scale IAM and identity governance platforms, specializing in React.js, TypeScript, Micro Frontends, Redux, TanStack, Node.js, GraphQL, and AWS serverless.",
+  "about": "As a React-focused Lead Software Engineer, I thrive on architecting and delivering high-impact solutions, particularly in the realm of enterprise-scale identity and access management. My passion lies in leveraging modern frontend technologies like React.js and TypeScript, combined with robust backend and cloud expertise in Node.js, GraphQL, and AWS serverless, to build scalable, maintainable, and high-performance applications. I am particularly adept at driving large-scale modernization efforts, embracing microfrontend architectures, and implementing best practices to enhance developer productivity and system reliability.\n\nI enjoy tackling complex technical challenges, leading teams through significant transformations, and fostering an environment of innovation. My professional philosophy centers around clean code, robust system design, and a continuous pursuit of performance optimization, often augmented by AI-assisted engineering tools. I am committed to delivering solutions that not only meet immediate business needs but also set a strong foundation for future growth and evolution.",
+  "skills": [
+    "React.js",
+    "TypeScript",
+    "JavaScript",
+    "Redux",
+    "TanStack Query",
+    "TanStack Form",
+    "Webpack Module Federation",
+    "Next.js",
+    "Micro Frontends",
+    "IBM Carbon",
+    "Framer Motion",
+    "HTML5",
+    "CSS3",
+    "Node.js",
+    "Express.js",
+    "Nest.js",
+    "GraphQL",
+    "REST APIs",
+    "AWS Lambda",
+    "AWS API Gateway",
+    "AWS CloudWatch",
+    "Azure",
+    "DynamoDB",
+    "MongoDB",
+    "SQL",
+    "Git",
+    "GitLab",
+    "CI/CD",
+    "Jira",
+    "Postman",
+    "Agile",
+    "Scrum",
+    "IBM Bob",
+    "Antigravity",
+    "Claude"
+  ],
+  "projects": [
+    {
+      "id": "p1",
+      "title": "Portfolio Website",
+      "description": "Interactive portfolio featuring dark/light mode, drag-and-drop layout, smooth animations, an embedded map, and full responsiveness.",
+      "tech": [
+        "React 18",
+        "TypeScript",
+        "Framer Motion",
+        "Matter.js",
+        "MapLibre GL",
+        "Vite"
+      ],
+      "source": "from_resume",
+      "link": "https://portfoliov1-mu-two.vercel.app/"
+    },
+    {
+      "id": "p2",
+      "title": "Phool4U",
+      "description": "Full-stack flower delivery platform complete with a product catalog, shopping cart, order management system, and secure user authentication.",
+      "tech": [
+        "Next.js",
+        "Supabase",
+        "Gemini API",
+        "Framer Motion"
+      ],
+      "source": "from_resume",
+      "link": "https://www.phool4u.in/"
+    },
+    {
+      "id": "p3",
+      "title": "HelloKirana",
+      "description": "End-to-end full-stack e-commerce application designed for local grocery stores, featuring comprehensive product management, a shopping cart, and order processing.",
+      "tech": [
+        "React",
+        "Node.js",
+        "Express.js",
+        "MongoDB"
+      ],
+      "source": "from_resume",
+      "link": "https://github.com/mrsourodip/helloKirana"
+    },
+    {
+      "id": "p4",
+      "title": "ECommerce API",
+      "description": "A secure REST API offering JWT authentication, full product CRUD operations, order management, and enhanced security via Helmet and rate-limiting.",
+      "tech": [
+        "Node.js",
+        "JWT",
+        "Helmet",
+        "Rate Limiting"
+      ],
+      "source": "from_resume",
+      "link": "https://ecommerce-api-8i9t.onrender.com/"
+    }
+  ],
+  "certifications": [
+    {
+      "id": "c1",
+      "title": "AWS Certified AI Practitioner",
+      "issuer": "Amazon Web Services",
+      "date": ""
+    },
+    {
+      "id": "c2",
+      "title": "Azure Fundamentals (AZ-900)",
+      "issuer": "Microsoft",
+      "date": ""
+    },
+    {
+      "id": "c3",
+      "title": "Generative AI Leader",
+      "issuer": "Google Cloud",
+      "date": ""
+    },
+    {
+      "id": "c4",
+      "title": "React & Problem Solving",
+      "issuer": "HackerRank",
+      "date": ""
+    }
+  ],
+  "experience": [
+    {
+      "id": "e1",
+      "company": "Persistent Systems",
+      "role": "Lead Software Engineer",
+      "date": "Dec 2023 — Present",
+      "description": [
+        "Owned UI modernization strategy for IBM ISC and ISIM, leading migration from Dojo to React.js and TypeScript with Carbon Design System, reducing front-end technical debt by 40%.",
+        "Defined and drove enterprise-wide Microfrontend architecture adoption across key modules, enabling independent team ownership and improving release cycles by ~30%.",
+        "Standardized front-end engineering practices across teams, enhancing maintainability, reducing duplication, and increasing developer productivity.",
+        "Led AI-assisted engineering transformation, integrating tools like IBM Bob for automated test generation, reducing manual unit testing effort by 30-40%."
+      ]
+    },
+    {
+      "id": "e2",
+      "company": "Persistent Systems",
+      "role": "Senior Software Engineer",
+      "date": "Jul 2023 — Dec 2023",
+      "description": [
+        "Delivered critical features for IBM Security Verify Governance (ISVG), including Manage Certification and Authorization modules, improving IAM workflow efficiency.",
+        "Built and enhanced ARC (Activity Risk Mitigation) module for real-time Segregation of Duties (SoD) detection, strengthening enterprise compliance and audit readiness.",
+        "Modernized legacy Dojo.js-based access workflows by introducing time-bound access controls and native file upload, significantly improving user experience.",
+        "Designed and implemented a dynamic Custom Roles framework using TanStack Form, with i18n and RTL support, reducing configuration effort by ~35%."
+      ]
+    },
+    {
+      "id": "e3",
+      "company": "Persistent Systems",
+      "role": "Software Engineer",
+      "date": "Jun 2022 — Jul 2023",
+      "description": [
+        "Developed and integrated REST APIs using TypeScript in a Node.js environment, ensuring seamless front-end integration and service scalability.",
+        "Led migration and modernization of legacy Java APIs to TypeScript, including detailed analysis and re-engineering to optimize performance and reduce technical debt.",
+        "Designed and implemented new backend capabilities such as AWS DynamoDB audit logging and event tracking using AWS Lambda, improving system observability.",
+        "Independently enhanced critical features and performed Root Cause Analysis (RCA) using AWS CloudWatch and Lambda, resolving QA/production incidents and improving system stability."
+      ]
+    }
+  ],
+  "contact": {
+    "email": "sourodipkundu.w@gmail.com",
+    "linkedin": "https://in.linkedin.com/in/sourodip-k",
+    "github": "https://github.com/mrsourodip",
+    "portfolio": "https://portfoliov1-mu-two.vercel.app/"
+  },
+  "resumeUrl": "./Sourodip_Kundu_Resume.pdf"
+}
